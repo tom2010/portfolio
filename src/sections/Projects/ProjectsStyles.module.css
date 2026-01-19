@@ -1,0 +1,51 @@
+.container {
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+
+    img{
+        max-width: 200px;
+        align-self: center;
+        background-color: var(--project-card-bg);
+        border-radius: 20px;
+    }
+
+    a{
+        text-decoration: none;
+        color: #222;
+        width: fit-content;
+        display: inline-block;
+        transition: transform 200ms ease-in-out;
+    }
+
+    a img{
+        max-width: 200px;
+        background-color: var(--project-card-bg);
+        border-radius: 20px;
+        transition: transform 200ms ease-in-out, box-shadow 200ms ease-in-out;
+        display: block;
+    }
+
+    a:hover img{
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+   
+}
+
+ .projectsContainer{
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+@media (width >= 800px) {
+    .projectsContainer{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 30px;
+    }
+}
